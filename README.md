@@ -35,8 +35,6 @@ npm run preview
 ## Ссылки
 
 - Репозиторий: https://github.com/skolopendrochka/voltcase-landing
-- Лендинг: https://skolopendrochka.github.io/voltcase-landing/
+- Лендинг: https://voltcase-landing.vercel.app/
 - Библиотека: https://github.com/skolopendrochka/voltcase-ui
-- Storybook: https://skolopendrochka.github.io/voltcase-ui/
-
-Сайт опубликован на GitHub Pages. Для Vercel подключите этот репозиторий: сборка `npm run build`, папка `dist`. Базовый путь в репозитории — `/`, отдельная сборка для Pages использует `/voltcase-landing/`.
+- Storybook: https://voltcase-ui.vercel.app/
