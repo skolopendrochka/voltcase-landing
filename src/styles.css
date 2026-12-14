@@ -4,11 +4,30 @@ body {
 }
 
 .site {
+  --vc-accent: #ff7a1a;
+  --vc-line: rgba(255, 122, 26, 0.2);
   min-height: 100vh;
   background:
     radial-gradient(900px 420px at 8% -10%, color-mix(in srgb, var(--vc-accent) 22%, transparent), transparent 60%),
     radial-gradient(680px 360px at 100% 0%, color-mix(in srgb, var(--vc-accent-2) 12%, transparent), transparent 55%),
     var(--vc-bg);
+}
+
+.site.vc-theme-light {
+  --vc-accent: #ef6a12;
+  --vc-line: rgba(48, 32, 8, 0.14);
+}
+
+.site .vc-rarity-legendary {
+  --rarity: #ff7a1a;
+}
+
+.site .vc-button--primary {
+  background: linear-gradient(180deg, #ffb067 0%, #ff7a1a 100%);
+}
+
+.site .vc-card svg circle {
+  fill: #ff7a1a;
 }
 
 .shell {
